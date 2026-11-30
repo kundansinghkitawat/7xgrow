@@ -14,8 +14,8 @@ export function CTA() {
         />
 
         <div className="relative flex flex-col justify-center items-center horizontal-padding-style vertical-padding-style text-center">
-          <h2 className="text-2xl leading-none tracking-tighter font-semibold">Ready to 7x Your Growth?</h2>
-          <p className="mt-4 opacity-70 text-center text-base leading-none">Join 100+ businesses that trust 7xGrow for data-driven digital marketing. Let&#39;s build your growth engine together.</p>
+          <h2 className="text-xl md:text-2xl leading-none tracking-tighter font-semibold">Ready to 7x Your Growth?</h2>
+          <p className="mt-4 opacity-70 text-center text-xs md:text-base leading-none">Join 100+ businesses that trust 7xGrow for data-driven digital marketing. Let&#39;s build your growth engine together.</p>
         </div>
       </div>
     </section>

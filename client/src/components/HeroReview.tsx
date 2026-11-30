@@ -20,7 +20,7 @@ export function HeroReview({ items = reviewItems }: Props) {
   });
 
   return (
-    <section className="section-style horizontal-padding-style vertical-margin-style">
+    <section className="section-style horizontal-padding-style vertical-margin-style py-7.5">
       <div className="relative h-[80svh] overflow-hidden [-webkit-mask-composite:source-in] mask-intersect [-webkit-mask-image:linear-gradient(to_bottom,transparent,black_20%,black_80%,transparent),linear-gradient(to_right,transparent,black_15%,black_85%,transparent)] [mask-image:linear-gradient(to_bottom,transparent,black_20%,black_80%,transparent),linear-gradient(to_right,transparent,black_15%,black_85%,transparent)]">
         <div className="absolute left-1/2 top-1/2 flex h-[160%] w-[130%] -translate-x-1/2 -translate-y-1/2 -rotate-12 justify-center gap-4">
           {columns.map((column, c) => (

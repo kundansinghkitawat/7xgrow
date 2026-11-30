@@ -16,6 +16,7 @@ import {
   services,
   type ContactIcon,
 } from "@/lib/contactItems";
+import { UdaipurMap } from "@/components/UdaipurMap";
 
 const ICONS: Record<ContactIcon, ComponentType<{ className?: string }>> = {
   mail: AtIcon,
@@ -95,6 +96,7 @@ export default function Contact() {
                   );
                 })}
               </ul>
+              <UdaipurMap className="mt-7.5"/>
             </div>
 
             {/* right: form */}

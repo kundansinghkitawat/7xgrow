@@ -322,3 +322,16 @@ export function CursorIcon({ size = 24, strokeWidth = 2, fill = "none", classNam
     </svg>
   );
 }
+
+export function BannerChevronIcon({ className }: { className?: string }) {
+  return (
+    <svg
+      viewBox="0 0 100 100"
+      fill="currentColor"
+      aria-hidden="true"
+      className={className}
+    >
+      <path d="M22 10 Q18 10 21 14 L58 50 L21 86 Q18 90 22 90 L40 90 Q44 90 47 87 L86 52 Q89 50 86 48 L47 13 Q44 10 40 10 Z" />
+    </svg>
+  );
+}

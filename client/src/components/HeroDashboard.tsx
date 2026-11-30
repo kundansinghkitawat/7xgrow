@@ -23,17 +23,21 @@ function StatNumber({ value, big }: { value: string; big?: boolean }) {
   return (
     <span className="font-number flex items-baseline gap-0.5 leading-none tracking-tighter tabular-nums">
       {prefix && (
-        <span className={`${small} italic-skew font-semibold text-white/35`}>
+        <span
+          className={`${small} italic-skew font-semibold text-white/35 leading-none [text-box:trim-both_cap_alphabetic]`}
+        >
           {prefix}
         </span>
       )}
       <span
-        className={`${big ? "text-6xl" : "text-4xl"} italic-skew font-medium text-white`}
+        className={`${big ? "text-6xl" : "text-4xl"} italic-skew font-medium text-white leading-none [text-box:trim-both_cap_alphabetic]`}
       >
         {number}
       </span>
       {suffix && (
-        <span className={`${small} italic-skew font-semibold text-white/35`}>
+        <span
+          className={`${small} italic-skew font-semibold text-white/35 leading-none [text-box:trim-both_cap_alphabetic]`}
+        >
           {suffix}
         </span>
       )}
@@ -195,7 +199,7 @@ export default function HeroDashboard() {
 
             <div className="flex justify-start items-baseline">
               <StatNumber value={stat.value} />
-              <p className="ml-1.5 text-xs leading-none tracking-tight text-white/50 font font-medium">
+              <p className="ml-1.5 text-xs leading-none tracking-tight text-white/50 font font-medium [text-box:trim-both_cap_alphabetic]">
                 {stat.label}, {stat.note}
               </p>
             </div>
