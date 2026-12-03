@@ -78,7 +78,7 @@ export function HeroService({ services = heroServiceItems }: Props) {
             ref={(el) => {
               cardRefs.current[i] = el;
             }}
-            className="@container absolute inset-0 overflow-hidden rounded-[2.5rem] bg-[radial-gradient(ellipse_100%_60%_at_50%_0%,#2a2a2a_0%,#252525_25%,#202020_45%,#181818_65%,#0c0c0c_85%,#000000_100%)] text-white will-change-transform"
+            className="@container absolute inset-0 overflow-hidden rounded-[2.5rem] card-grad-v1 text-white will-change-transform"
           >
             {service.imageUrl && (
               <Image
