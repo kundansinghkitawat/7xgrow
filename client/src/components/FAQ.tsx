@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { type FaqItem } from "@/lib/faqItems";
 import { ChevronIcon } from "./Icons";
+import { SectionHeadlineSupport } from "./SectionHeadlineSupport";
 
 type Props = {
   items: FaqItem[];
@@ -25,9 +26,7 @@ export function FAQ({ items }: Props) {
 
   return (
     <section className="section-style horizontal-padding-style vertical-margin-style max-w-3xl text-center">
-      <h2 className="mb-6 text-3xl font-semibold tracking-tighter leading-none">
-        FAQs
-      </h2>
+      <SectionHeadlineSupport heading="FAQs" />
 
       <div className="flex flex-col">
         {visibleItems.map((item) => {

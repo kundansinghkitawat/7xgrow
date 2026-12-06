@@ -2,8 +2,8 @@ import Image from "next/image";
 
 export function CTA() {
   return (
-    <section className="section-style horizontal-padding-style vertical-margin-style flex flex-col">
-      <div className="relative w-full flex-1 rounded-[2.5rem] overflow-hidden">
+    <section className="section-style cta-horizontal-padding-style vertical-margin-style flex flex-col">
+      <div className="relative w-full flex-1 rounded-[2.5rem] overflow-hidden border-4 border-black bg-black">
         <Image
           src="/cta.webp"
           alt=""
@@ -13,9 +13,9 @@ export function CTA() {
           className="absolute inset-0 object-cover object-top opacity-40"
         />
 
-        <div className="relative flex flex-col justify-center items-center horizontal-padding-style vertical-padding-style text-center">
+        <div className="relative flex flex-col justify-center items-center text-center cta-vertical-padding-style horizontal-padding-style">
           <h2 className="text-xl md:text-2xl leading-none tracking-tighter font-semibold">Ready to 7x Your Growth?</h2>
-          <p className="mt-4 opacity-70 text-center text-xs md:text-base leading-none">Join 100+ businesses that trust 7xGrow for data-driven digital marketing. Let&#39;s build your growth engine together.</p>
+          <p className="mt-5 opacity-70 text-center text-sm md:text-base leading-none">Join 100+ businesses that trust 7xGrow for data-driven digital marketing. Let&#39;s build your growth engine together.</p>
         </div>
       </div>
     </section>
