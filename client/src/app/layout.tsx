@@ -4,6 +4,8 @@ import "./globals.css";
 import { Header } from "@/components/Header";
 import { LenisProvider } from "@/components/LenisProvider";
 import { Footer } from "@/components/Footer";
+import { FloatingCta } from "@/components/FloatingCTA";
+import { BottomNav } from "@/components/BottomNav";
 
 const outfit = Outfit({
   variable: "--font-outfit",
@@ -32,6 +34,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <LenisProvider>
           <main>{children}</main>
         </LenisProvider>
+        <BottomNav />
+        <FloatingCta />
         <Footer />
       </body>
     </html>

@@ -8,6 +8,7 @@ import {
   WhatsappIcon,
   type Props as IconProps,
 } from "@/components/Icons";
+import { siteItem, siteLinks } from "./siteItems";
 
 export type FooterLink = {
   label: string;
@@ -19,11 +20,11 @@ export type SocialLink = FooterLink & {
 };
 
 export const footerContent = {
-  brand: "7xGrow",
-  wordmark: "7xGrow",
+  brand: siteItem.brand,
+  wordmark: siteItem.brand,
   description:
     "7xGrow is a premier digital marketing agency in Udaipur specializing in SEO, PPC, social media marketing, and data-driven growth strategies.",
-  address: "Udaipur, Rajasthan, India",
+  address: siteItem.location,
   followTitle: "Follow Us",
   servicesTitle: "Services",
   companyTitle: "Company",
@@ -49,8 +50,8 @@ export const footerServices: FooterLink[] = [
 
 export const footerCompany: FooterLink[] = [
   { label: "About Us", href: "/about" },
+  { label: "Blog", href: "/blog" },
   { label: "Cases", href: "/cases" },
-  { label: "Careers", href: "/careers" },
   { label: "Contact", href: "/contact" },
 ];
 
@@ -65,5 +66,5 @@ export const footerSocialLinks: SocialLink[] = [
   { label: "X", href: "#", Icon: TwitterIcon },
   { label: "Facebook", href: "#", Icon: FacebookIcon },
   { label: "Youtube", href: "#", Icon: YoutubeIcon },
-  { label: "Whatsapp", href: "#", Icon: WhatsappIcon },
+  { label: "Whatsapp", href: siteLinks.whatsapp, Icon: WhatsappIcon },
 ];

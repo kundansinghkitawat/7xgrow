@@ -175,6 +175,8 @@ export function Footer({
           </svg>
         </div>
       </div>
+
+      <div className="w-full h-15 md:hidden"/>
     </footer>
   );
 }

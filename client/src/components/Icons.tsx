@@ -5,7 +5,12 @@ export type Props = {
   className?: string;
 };
 
-export function MenuIcon({ size = 24, strokeWidth = 2.5, fill = "none", className }: Props) {
+export function MenuIcon({
+  size = 24,
+  strokeWidth = 2.5,
+  fill = "none",
+  className,
+}: Props) {
   return (
     <svg
       width={size}
@@ -23,7 +28,12 @@ export function MenuIcon({ size = 24, strokeWidth = 2.5, fill = "none", classNam
   );
 }
 
-export function CloseIcon({ size = 24, strokeWidth = 2.5, fill = "none", className }: Props) {
+export function CloseIcon({
+  size = 24,
+  strokeWidth = 2.5,
+  fill = "none",
+  className,
+}: Props) {
   return (
     <svg
       width={size}
@@ -41,7 +51,12 @@ export function CloseIcon({ size = 24, strokeWidth = 2.5, fill = "none", classNa
   );
 }
 
-export function FacebookIcon({ size = 24, strokeWidth = 2, fill = "none", className }: Props) {
+export function FacebookIcon({
+  size = 24,
+  strokeWidth = 2,
+  fill = "none",
+  className,
+}: Props) {
   return (
     <svg
       width={size}
@@ -59,7 +74,12 @@ export function FacebookIcon({ size = 24, strokeWidth = 2, fill = "none", classN
   );
 }
 
-export function InstagramIcon({ size = 24, strokeWidth = 2, fill = "none", className }: Props) {
+export function InstagramIcon({
+  size = 24,
+  strokeWidth = 2,
+  fill = "none",
+  className,
+}: Props) {
   return (
     <svg
       width={size}
@@ -79,7 +99,12 @@ export function InstagramIcon({ size = 24, strokeWidth = 2, fill = "none", class
   );
 }
 
-export function LinkedinIcon({ size = 24, strokeWidth = 2, fill = "none", className }: Props) {
+export function LinkedinIcon({
+  size = 24,
+  strokeWidth = 2,
+  fill = "none",
+  className,
+}: Props) {
   return (
     <svg
       width={size}
@@ -101,7 +126,12 @@ export function LinkedinIcon({ size = 24, strokeWidth = 2, fill = "none", classN
   );
 }
 
-export function TwitterIcon({ size = 24, strokeWidth = 2, fill = "none", className }: Props) {
+export function TwitterIcon({
+  size = 24,
+  strokeWidth = 2,
+  fill = "none",
+  className,
+}: Props) {
   return (
     <svg
       width={size}
@@ -120,7 +150,12 @@ export function TwitterIcon({ size = 24, strokeWidth = 2, fill = "none", classNa
   );
 }
 
-export function GithubIcon({ size = 24, strokeWidth = 2, fill = "none", className }: Props) {
+export function GithubIcon({
+  size = 24,
+  strokeWidth = 2,
+  fill = "none",
+  className,
+}: Props) {
   return (
     <svg
       width={size}
@@ -139,7 +174,12 @@ export function GithubIcon({ size = 24, strokeWidth = 2, fill = "none", classNam
   );
 }
 
-export function YoutubeIcon({ size = 24, strokeWidth = 2, fill = "none", className }: Props) {
+export function YoutubeIcon({
+  size = 24,
+  strokeWidth = 2,
+  fill = "none",
+  className,
+}: Props) {
   return (
     <svg
       width={size}
@@ -158,7 +198,12 @@ export function YoutubeIcon({ size = 24, strokeWidth = 2, fill = "none", classNa
   );
 }
 
-export function ChevronIcon({ size = 24, strokeWidth = 2.5, fill = "none", className }: Props) {
+export function ChevronIcon({
+  size = 24,
+  strokeWidth = 2.5,
+  fill = "none",
+  className,
+}: Props) {
   return (
     <svg
       width={size}
@@ -176,7 +221,35 @@ export function ChevronIcon({ size = 24, strokeWidth = 2.5, fill = "none", class
   );
 }
 
-export function WhatsappIcon({ size = 24, strokeWidth = 2, fill = "none", className }: Props) {
+export function PlusIcon({
+  size = 24,
+  strokeWidth = 2.5,
+  fill = "none",
+  className,
+}: Props) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill={fill}
+      stroke="currentColor"
+      strokeWidth={strokeWidth}
+      strokeLinecap="round"
+      className={className}
+    >
+      <line x1="5" y1="12" x2="19" y2="12" />
+      <line x1="12" y1="5" x2="12" y2="19" />
+    </svg>
+  );
+}
+
+export function WhatsappIcon({
+  size = 24,
+  strokeWidth = 2,
+  fill = "none",
+  className,
+}: Props) {
   return (
     <svg
       width={size}
@@ -220,8 +293,12 @@ export function BoxPointIcon({ size = 24, fill, className }: Props) {
   );
 }
 
-
-export function LocateIcon({ size = 24, strokeWidth = 2, fill = "none", className }: Props) {
+export function LocateIcon({
+  size = 24,
+  strokeWidth = 2,
+  fill = "none",
+  className,
+}: Props) {
   return (
     <svg
       width={size}
@@ -241,9 +318,12 @@ export function LocateIcon({ size = 24, strokeWidth = 2, fill = "none", classNam
   );
 }
 
-
-
-export function SmartphoneIcon({ size = 24, strokeWidth = 2, fill = "none", className }: Props) {
+export function SmartphoneIcon({
+  size = 24,
+  strokeWidth = 2,
+  fill = "none",
+  className,
+}: Props) {
   return (
     <svg
       width={size}
@@ -266,7 +346,12 @@ export function SmartphoneIcon({ size = 24, strokeWidth = 2, fill = "none", clas
   );
 }
 
-export function AtIcon({ size = 24, strokeWidth = 2, fill = "none", className }: Props) {
+export function AtIcon({
+  size = 24,
+  strokeWidth = 2,
+  fill = "none",
+  className,
+}: Props) {
   return (
     <svg
       width={size}
@@ -285,7 +370,12 @@ export function AtIcon({ size = 24, strokeWidth = 2, fill = "none", className }:
   );
 }
 
-export function MapPinIcon({ size = 24, strokeWidth = 2, fill = "none", className }: Props) {
+export function MapPinIcon({
+  size = 24,
+  strokeWidth = 2,
+  fill = "none",
+  className,
+}: Props) {
   return (
     <svg
       width={size}
@@ -304,8 +394,12 @@ export function MapPinIcon({ size = 24, strokeWidth = 2, fill = "none", classNam
   );
 }
 
-
-export function CursorIcon({ size = 24, strokeWidth = 2, fill = "none", className }: Props) {
+export function CursorIcon({
+  size = 24,
+  strokeWidth = 2,
+  fill = "none",
+  className,
+}: Props) {
   return (
     <svg
       width={size}
@@ -332,6 +426,147 @@ export function BannerChevronIcon({ className }: { className?: string }) {
       className={className}
     >
       <path d="M22 10 Q18 10 21 14 L58 50 L21 86 Q18 90 22 90 L40 90 Q44 90 47 87 L86 52 Q89 50 86 48 L47 13 Q44 10 40 10 Z" />
+    </svg>
+  );
+}
+
+export function AboutIcon({
+  size = 24,
+  strokeWidth = 2,
+  fill = "none",
+  className,
+}: Props) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill={fill}
+      stroke="currentColor"
+      strokeWidth={strokeWidth}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className={className}
+    >
+      <circle cx="12" cy="8" r="4" />
+      <path d="M4.5 20.5a7.5 7.5 0 0 1 15 0" />
+    </svg>
+  );
+}
+
+export function BlogIcon({
+  size = 24,
+  strokeWidth = 2,
+  fill = "none",
+  className,
+}: Props) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill={fill}
+      stroke="currentColor"
+      strokeWidth={strokeWidth}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className={className}
+    >
+      <rect x="4" y="3" width="16" height="18" rx="3" />
+      <path d="M8 8h4" />
+      <path d="M8 12h8" />
+      <path d="M8 16h6" />
+    </svg>
+  );
+}
+
+export function ServicesIcon({ size = 24, strokeWidth = 2, fill = "none", className }: Props) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill={fill}
+      stroke="currentColor"
+      strokeWidth={strokeWidth}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className={className}
+    >
+      <rect x="4" y="4" width="6.5" height="6.5" rx="2" />
+      <rect x="13.5" y="4" width="6.5" height="6.5" rx="2" />
+      <rect x="4" y="13.5" width="6.5" height="6.5" rx="2" />
+      <path d="M16.75 14.75v4" />
+      <path d="M14.75 16.75h4" />
+    </svg>
+  );
+}
+
+export function CasesIcon({ size = 24, strokeWidth = 2, fill = "none", className }: Props) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill={fill}
+      stroke="currentColor"
+      strokeWidth={strokeWidth}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className={className}
+    >
+      <circle cx="12" cy="12" r="9" />
+      <circle cx="12" cy="12" r="4.5" />
+      <path d="M12 12l8-8" />
+      <path d="M16.5 4H20v3.5" />
+    </svg>
+  );
+}
+
+export function ContactIcon({
+  size = 24,
+  strokeWidth = 2,
+  fill = "none",
+  className,
+}: Props) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill={fill}
+      stroke="currentColor"
+      strokeWidth={strokeWidth}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className={className}
+    >
+      <rect x="3" y="5" width="18" height="14" rx="3" />
+      <path d="m4 8 8 5.5L20 8" />
+    </svg>
+  );
+}
+
+export function HomeIcon({
+  size = 24,
+  strokeWidth = 2,
+  fill = "none",
+  className,
+}: Props) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill={fill}
+      stroke="currentColor"
+      strokeWidth={strokeWidth}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className={className}
+    >
+      <path d="M3 11.5 12 4l9 7.5" />
+      <path d="M5 10v9a1 1 0 0 0 1 1h4v-5h4v5h4a1 1 0 0 0 1-1v-9" />
     </svg>
   );
 }
