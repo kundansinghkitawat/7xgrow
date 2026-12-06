@@ -7,6 +7,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 import Link from "next/link";
 import { BoxPointIcon } from "./Icons";
+import { SectionHeadlineSupport } from "./SectionHeadlineSupport";
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
@@ -58,6 +59,11 @@ export function HeroAbout() {
 
   return (
     <section className="w-full section-style horizontal-padding-style vertical-margin-style relative">
+      <SectionHeadlineSupport
+        heading="Built to Grow Your Business, Not Just Your Traffic"
+        subHeading="We replace guesswork with data-driven strategy, so every click, lead, and campaign moves your B2B company toward predictable, long-term growth."
+      />
+
       <div className="grid grid-cols-1 sm:grid-cols-2 sm:grid-rows-3 gap-2.5 sm:min-h-200">
         <div
           ref={boxRef}

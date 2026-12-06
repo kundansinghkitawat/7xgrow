@@ -104,7 +104,7 @@ export function HeroService({ services = heroServiceItems }: Props) {
                 </span>
               )}
 
-              <h3 className="relative text-2xl font-semibold leading-none tracking-tighter">
+              <h3 className="relative text-xl md:text-2xl font-semibold leading-none tracking-tighter">
                 {service.title}
               </h3>
               <p className="relative text-sm leading-none tracking-tight opacity-70">

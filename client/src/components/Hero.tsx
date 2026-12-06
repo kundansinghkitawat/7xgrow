@@ -1,4 +1,4 @@
-import { SubHeadings } from "./SubHeadings";
+import { HeroSubHeadings } from "./HeroSubHeadings";
 import { Bush } from "./Bush";
 import { Companies } from "./Companies";
 
@@ -8,7 +8,6 @@ export function Hero() {
 
   return (
     <section className="section-style horizontal-padding-style vertical-padding-style min-h-svh flex flex-col justify-center items-center relative isolate ">
-      
       {/* hero headings */}
       <h1 className="relative flex flex-col select-none w-full md:w-fit">
         <span className="relative z-20 text-sm lg:text-base leading-snug lg:leading-0 self-center text-white font-medium tracking-tight">
@@ -18,7 +17,9 @@ export function Hero() {
           <span className="inline-block text-transparent brand-gradient bg-clip-text mr-[1vw]">
             Digital{" "}
           </span>
-          <span className="md:hidden"><br /></span>
+          <span className="md:hidden">
+            <br />
+          </span>
           <span className="text-white mix-blend-difference text-right">
             Marketing
           </span>
@@ -26,10 +27,12 @@ export function Hero() {
       </h1>
 
       {/* colorful bush transparent hero */}
-      <Bush/>
+      <Bush />
 
       {/* hero subheadings */}
-      <SubHeadings className="z-30 sm:text-center sm:w-2/3">{heroSubheadings}</SubHeadings>
+      <HeroSubHeadings className="z-30 sm:text-center sm:w-2/3">
+        {heroSubheadings}
+      </HeroSubHeadings>
 
       <Companies />
     </section>

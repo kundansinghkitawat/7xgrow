@@ -5,7 +5,7 @@ type Props = {
   className?: string;
 };
 
-export function SubHeadings({ children, className }: Props) {
+export function HeroSubHeadings({ children, className }: Props) {
   return (
     <p
       className={`relative mt-5 md:mt-2.5 w-full md:mx-auto md:max-w-lg text-left md:text-center text-base lg:text-lg leading-snug tracking-tight text-white ${className}`}
