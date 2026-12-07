@@ -24,7 +24,7 @@ function CaseCard({ item }: CaseCardProps) {
         <span className="bg-white/17 absolute right-1 top-4 px-1.5 py-0.5 text-xs font-medium rounded-md rounded-tr-sm rounded-bl-sm text-white/50">
           {item.tag}
         </span>
-        
+
         <div className="mt-3 flex flex-col justify-center items-start">
           <h3 className="text-2xl font-number italic-skew leading-none">
             {item.metric}
@@ -38,13 +38,15 @@ function CaseCard({ item }: CaseCardProps) {
           <h4 className="mt-7.5 text-lg font-semibold">{item.title}</h4>
           <p className="leading-snug opacity-60">{item.description}</p>
         </div>
-        <span className="text-xs text-white/40 mt-5 underline hover:text-brand-pink font-semibold cursor-pointer">Read Case Study</span>
+        <span className="text-xs text-white/40 mt-5 underline hover:text-brand-pink font-semibold cursor-pointer">
+          Read Case Study
+        </span>
       </div>
     </article>
   );
 }
 
-export default function CaseList() {
+export default function Cases() {
   const [active, setActive] = useState<Category>("All Work");
 
   const filtered =
@@ -54,16 +56,18 @@ export default function CaseList() {
 
   return (
     <section className="">
-      <div className="relative max-w-fit gap-x-7.5 gap-y-1 flex justify-center items-center mx-auto bg-background p-1 rounded-full horizontal-padding-style flex-wrap">
-        {categories.map((category) => (
-          <button
-            className={`${active === category ? "bg-brand-pink text-black font-medium" : "bg-transparent text-white/40"} text-center text-sm sm:text-base md:text-lg px-3 py-1 rounded-full tracking-tight cursor-pointer`}
-            key={category}
-            onClick={() => setActive(category)}
-          >
-            {category}
-          </button>
-        ))}
+      <div className="horizontal-padding-style">
+        <div className="relative mx-auto flex max-w-fit flex-wrap items-center justify-center gap-x-2.5 gap-y-1 rounded-full bg-background p-1 md:gap-x-5">
+          {categories.map((category) => (
+            <button
+              className={`${active === category ? "bg-brand-pink text-black font-medium border-2 border-brand-pink" : "bg-transparent text-white/40 border-2 border-white/15"} text-center text-sm sm:text-base md:text-lg px-3 py-1 rounded-full tracking-tight cursor-pointer`}
+              key={category}
+              onClick={() => setActive(category)}
+            >
+              {category}
+            </button>
+          ))}
+        </div>
       </div>
 
       <div className="section-style vertical-margin-style horizontal-padding-style grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
