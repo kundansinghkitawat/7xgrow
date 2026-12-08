@@ -1,14 +1,13 @@
+import { siteItem, siteLinks } from "./siteItems";
+
 export type ContactIcon = "mail" | "call" | "location";
 
 export interface ContactInfoItem {
   id: string;
   icon: ContactIcon;
   label: string;
-  /** Main line (email, phone number, or first address line) */
   value: string;
-  /** Extra lines under the value (used for the address) */
   extraLines?: string[];
-  /** Optional link (mailto: or tel:). Leave out for plain text. */
   href?: string;
 }
 
@@ -30,22 +29,22 @@ export const contactInfo: ContactInfoItem[] = [
     id: "email",
     icon: "mail",
     label: "Chat to us",
-    value: "hello@7xgrow.in",
-    href: "mailto:hello@7xgrow.in",
+    value: siteItem.email,
+    href: siteLinks.email,
   },
   {
     id: "phone",
     icon: "call",
     label: "Call us",
-    value: "+1 (555) 123-4567",
-    href: "tel:+15551234567",
+    value: siteItem.contact,
+    href: siteLinks.phone,
   },
   {
     id: "address",
     icon: "location",
     label: "Visit us",
-    value: "Udaipur, Rajasthan, India",
-    // extraLines: ["Tech City, CA 94000"],
+    value: siteItem.location,
+    href: siteLinks.map,
   },
 ];
 
@@ -60,7 +59,10 @@ export const services: ServiceOption[] = [
 export const formContent = {
   fullName: { label: "Full Name", placeholder: "John Doe" },
   workEmail: { label: "Work Email", placeholder: "johndoe@company.com" },
-  website: { label: "Company Website URL", placeholder: "https://examplecompany.com" },
+  website: {
+    label: "Company Website URL",
+    placeholder: "https://examplecompany.com",
+  },
   services: { label: "Which services do you need?" },
   goals: { label: "Project Goals", placeholder: "Write your message..." },
   submit: "Send Message",

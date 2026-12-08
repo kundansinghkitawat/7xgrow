@@ -4,14 +4,17 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { useLenis } from "lenis/react";
 import { MenuIcon, CloseIcon } from "./Icons";
 import { MenuOpen } from "./MenuOpen";
 import { navItems } from "@/lib/navItems";
+import { siteItem, siteLinks } from "@/lib/siteItems";
 
 gsap.registerPlugin(ScrollTrigger);
 
 export function Header() {
   const [isOpen, setIsOpen] = useState(false);
+  const lenis = useLenis();
 
   const headerRef = useRef<HTMLElement>(null);
   const isOpenRef = useRef(false);
@@ -66,6 +69,18 @@ export function Header() {
     }
   }, [isOpen]);
 
+  useEffect(() => {
+    if (!lenis) return;
+
+    if (isOpen) {
+      lenis.stop();
+    } else {
+      lenis.start();
+    }
+
+    return () => lenis.start();
+  }, [isOpen, lenis]);
+
   return (
     <>
       <div className="fixed top-5 left-1/2 -translate-x-1/2 z-50 w-full md:w-fit">
@@ -76,9 +91,9 @@ export function Header() {
           <Link
             href="/"
             onClick={() => setIsOpen(false)}
-            className={`${isOpen ? "text-black" : "text-white"} font-semibold tracking-tight leading-none transition-colors duration-700 ease-out text-xl`}
+            className={`text-white font-semibold tracking-tight leading-none transition-colors duration-700 ease-out text-xl`}
           >
-            7xGrow
+            {siteItem.brand}
           </Link>
           <nav className="section-style md:block hidden">
             <ul className="flex items-center justify-center gap-6 lg:gap-8">
@@ -94,16 +109,21 @@ export function Header() {
               ))}
             </ul>
           </nav>
-          <Link href="/" className="text-nowrap md:block hidden">
-            Book demo
-          </Link>
+          <a
+            href={siteLinks.whatsapp}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-nowrap md:block hidden"
+          >
+            Call us
+          </a>
 
           <button
             type="button"
             onClick={() => setIsOpen(!isOpen)}
             aria-label={isOpen ? "Close menu" : "Open menu"}
             aria-expanded={isOpen}
-            className={`md:hidden ${isOpen ? "text-black" : "text-white"} relative w-6 h-6 transition-colors duration-700 ease-out`}
+            className={`md:hidden text-white relative w-6 h-6 transition-colors duration-700 ease-out`}
           >
             <MenuIcon
               size={24}
@@ -124,7 +144,7 @@ export function Header() {
           </button>
         </header>
       </div>
-      
+
       <div onClick={() => setIsOpen(false)}>
         <MenuOpen isOpen={isOpen} />
       </div>

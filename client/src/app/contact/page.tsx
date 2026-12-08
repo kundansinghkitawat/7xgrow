@@ -16,6 +16,7 @@ import {
   services,
   type ContactIcon,
 } from "@/lib/contactItems";
+import { UdaipurMap } from "@/components/UdaipurMap";
 
 const ICONS: Record<ContactIcon, ComponentType<{ className?: string }>> = {
   mail: AtIcon,
@@ -33,7 +34,7 @@ export default function Contact() {
         Contacts
       </h1>
       <section className="section-style horizontal-padding-style vertical-margin-style !mt-0 flex flex-col justify-center items-center">
-        <div className="p-5 lg:p-10 border-4 border-[#212121] rounded-4xl overflow-hidden relative flex w-fit items-center justify-center bg-[#111111] text-white mx-auto">
+        <div className="p-5 lg:p-10 border-4 border-[#212121] rounded-[2.5rem] overflow-hidden relative flex w-fit items-center justify-center bg-[#111111] text-white mx-auto">
           {/* background effect */}
           <div className="absolute inset-0 overflow-hidden">
             <BeamBG beamPosition="top-center" />
@@ -95,6 +96,7 @@ export default function Contact() {
                   );
                 })}
               </ul>
+              <UdaipurMap className="mt-7.5"/>
             </div>
 
             {/* right: form */}
