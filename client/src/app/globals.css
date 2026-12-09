@@ -78,6 +78,16 @@
   --color-banner-bg: #171717;
   --font-sans: var(--font-outfit);
   --font-number: var(--font-teko), sans-serif;
+  --animate-marquee-y: marquee-y 40s linear infinite;
+
+  @keyframes marquee-y {
+    from {
+      transform: translateY(0);
+    }
+    to {
+      transform: translateY(-50%);
+    }
+  }
 }
 
 body {
