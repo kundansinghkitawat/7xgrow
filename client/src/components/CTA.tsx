@@ -1,4 +1,6 @@
 import Image from "next/image";
+import Link from "next/link";
+import Button from "./ui/Button";
 
 export function CTA() {
   return (
@@ -14,8 +16,19 @@ export function CTA() {
         />
 
         <div className="relative flex flex-col justify-center items-center text-center cta-vertical-padding-style horizontal-padding-style">
-          <h2 className="text-xl md:text-2xl leading-none tracking-tighter font-semibold">Ready to 7x Your Growth?</h2>
-          <p className="mt-5 opacity-70 text-center text-sm md:text-base leading-none">Join 100+ businesses that trust 7xGrow for data-driven digital marketing. Let&#39;s build your growth engine together.</p>
+          <h2 className="text-xl md:text-2xl leading-none tracking-tighter font-semibold">
+            Ready to 7x Your Growth?
+          </h2>
+          <p className="mt-5 opacity-70 text-center text-sm md:text-base leading-none">
+            Join 100+ businesses that trust 7xGrow for data-driven digital
+            marketing. Let&#39;s build your growth engine together.
+          </p>
+
+          <div className="absolute bottom-[15%]">
+            <Button variant="secondary" className="backdrop-blur-md">
+              <Link href="/contact">Book demo</Link>
+            </Button>
+          </div>
         </div>
       </div>
     </section>
