@@ -49,7 +49,7 @@ const sortedPosts = [...blogItems].sort(
 
 function FeaturedCard({ post }: PostCardProps) {
   return (
-    <article className="grid grid-cols-1 gap-2.5 rounded-4xl bg-white/8 p-2.5 md:grid-cols-2">
+    <article className="grid grid-cols-1 gap-0 rounded-4xl bg-[#252525] p-1.25 md:grid-cols-2">
       <div className="relative h-64 overflow-hidden rounded-[1.75rem] bg-linear-to-br from-white/10 to-white/0 md:h-96">
         <Image
           src={post.coverImage}
@@ -61,7 +61,7 @@ function FeaturedCard({ post }: PostCardProps) {
         />
       </div>
 
-      <div className="flex flex-col justify-between gap-8 p-4 md:p-6">
+      <div className="flex flex-col justify-between gap-8 p-3.5">
         <div>
           <div className="flex flex-wrap items-center gap-1.5">
             <span className={latestChip}>Latest</span>
@@ -93,7 +93,7 @@ function FeaturedCard({ post }: PostCardProps) {
 
 function PostCard({ post }: PostCardProps) {
   return (
-    <article className="flex flex-col gap-2.5 rounded-4xl bg-white/8 p-2.5">
+    <article className="flex flex-col gap-2.5 rounded-4xl bg-[#252525] p-1.25">
       <div className="relative h-52 overflow-hidden rounded-[1.75rem] bg-linear-to-br from-white/10 to-white/0">
         <Image
           src={post.coverImage}
