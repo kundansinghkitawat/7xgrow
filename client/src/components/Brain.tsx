@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { brainItems, type BrainItem } from "@/lib/brainItems";
+import { SectionHeadlineSupport } from "./SectionHeadlineSupport";
 
 type Props = {
   member: BrainItem;
@@ -57,6 +58,10 @@ function BrainCard({ member }: Props) {
 export function Brain() {
   return (
     <section className="w-full section-style horizontal-padding-style vertical-margin-style">
+      <SectionHeadlineSupport
+              heading="Brains Behind Our Excellence"
+              subHeading="A leader with a vision and a team with the skills to match. Meet the minds who plan, build, and grow your brand every single day."
+            />
       <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
         {brainItems.map((member) => (
           <BrainCard key={member.name} member={member} />
