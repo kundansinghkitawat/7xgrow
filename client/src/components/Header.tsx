@@ -9,6 +9,7 @@ import { MenuIcon, CloseIcon } from "./Icons";
 import { MenuOpen } from "./MenuOpen";
 import { navItems } from "@/lib/navItems";
 import { siteItem, siteLinks } from "@/lib/siteItems";
+import Button from "./ui/Button";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -109,14 +110,16 @@ export function Header() {
               ))}
             </ul>
           </nav>
-          <a
-            href={siteLinks.whatsapp}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-nowrap md:block hidden"
-          >
-            Call us
-          </a>
+          <Button variant="secondary" size="sm" className="md:block hidden">
+            <a
+              href={siteLinks.whatsapp}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-nowrap md:block hidden"
+            >
+              Call us
+            </a>
+          </Button>
 
           <button
             type="button"
