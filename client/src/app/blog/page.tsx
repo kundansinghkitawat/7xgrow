@@ -8,6 +8,7 @@ import { categories as caseCategories, type Category } from "@/lib/caseItems";
 
 type PostCardProps = {
   post: BlogItem;
+  isLatest?: boolean;
 };
 
 type BlogTab = "All Posts" | Exclude<Category, "All Work">;
@@ -27,6 +28,8 @@ const featuredChipShape =
   "px-2.5 py-1 text-base font-medium leading-none rounded-lg rounded-tr-md rounded-bl-md";
 
 const categoryChip = `${chipShape} absolute right-3 top-3 bg-white text-black`;
+
+const latestCardChip = `${chipShape} absolute left-3 top-3 bg-brand-pink text-black`;
 
 const latestChip = `${featuredChipShape} bg-brand-pink text-black`;
 
@@ -91,7 +94,7 @@ function FeaturedCard({ post }: PostCardProps) {
   );
 }
 
-function PostCard({ post }: PostCardProps) {
+function PostCard({ post, isLatest = false }: PostCardProps) {
   return (
     <article className="flex flex-col gap-2.5 rounded-4xl bg-[#252525] p-1.25">
       <div className="relative h-52 overflow-hidden rounded-[1.75rem] bg-linear-to-br from-white/10 to-white/0">
@@ -102,6 +105,7 @@ function PostCard({ post }: PostCardProps) {
           sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
           className="object-cover"
         />
+        {isLatest && <span className={latestCardChip}>Latest</span>}
         <span className={categoryChip}>{post.category}</span>
       </div>
 
@@ -178,7 +182,19 @@ export default function Blog() {
         </div>
 
         <div className="section-style vertical-margin-style horizontal-padding-style flex flex-col gap-2.5">
-          {featured && <FeaturedCard post={featured} />}
+          {featured && (
+            <>
+              {/* Below sm: same look as the other cards, plus the Latest badge */}
+              <div className="sm:hidden">
+                <PostCard post={featured} isLatest />
+              </div>
+
+              {/* sm and above: the big featured card */}
+              <div className="hidden sm:block">
+                <FeaturedCard post={featured} />
+              </div>
+            </>
+          )}
 
           {rest.length > 0 && (
             <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
