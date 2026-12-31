@@ -1,5 +1,3 @@
-"use client";
-
 import type { ComponentType } from "react";
 import {
   AtIcon,
@@ -17,6 +15,15 @@ import {
   type ContactIcon,
 } from "@/lib/contactItems";
 import { UdaipurMap } from "@/components/UdaipurMap";
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Contact Us 7xGrow",
+  description:
+    "Book a free demo or claim your free audit. Talk to 7xGrow about your growth goals.",
+  alternates: { canonical: "/contact" },
+  openGraph: { url: "/contact" },
+};
 
 const ICONS: Record<ContactIcon, ComponentType<{ className?: string }>> = {
   mail: AtIcon,

@@ -5,7 +5,7 @@ import Image from "next/image";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
-import { heroServiceItems, type ServiceItem } from "@/lib/serviceItems";
+import { heroServiceItems, type ServiceItem } from "@/lib/heroServiceItems";
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
@@ -69,9 +69,9 @@ export function HeroService({ services = heroServiceItems }: Props) {
   return (
     <div
       ref={sectionRef}
-      className="flex w-full items-center justify-center overflow-hidden horizontal-padding-style vertical-margin-style !mb-0"
+      className="flex w-full items-center justify-center overflow-x-clip horizontal-padding-style vertical-margin-style !mb-0"
     >
-      <div className="relative h-[65svh] aspect-2/3">
+      <div className="relative aspect-2/3 w-[min(100%,calc(65svh*2/3))]">
         {services.map((service, i) => (
           <div
             key={service.id}

@@ -1,13 +1,16 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import Link from "next/link";
-import { BoxPointIcon } from "@/components/Icons";
 import { CTA } from "@/components/CTA";
-import { serviceHref, servicesItems } from "@/lib/servicesItems";
+import { servicesItems } from "@/lib/servicesItems";
 import { getServiceDetail } from "@/lib/serviceDetails";
 import { FAQ } from "@/components/FAQ";
 import type { FaqItem } from "@/lib/faqItems";
 import { ServiceSlugHero } from "../ServiceSlugHero";
+import { ServiceSlugWhy } from "../ServiceSlugWhy";
+import { ServiceSlugSubServices } from "../ServiceSlugSubServices";
+import { ServiceSlugCases } from "../ServiceSlugCases";
+import { ServiceSlugTools } from "../ServiceSlugTools";
+import { ServiceSlugProcess } from "../ServiceSlugProcess";
 
 // This page depends fully on the slug, so it cannot share a prefetched shell
 export const instant = false;
@@ -25,39 +28,28 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const detail = getServiceDetail(slug);
   if (!detail) return {};
+
+  const { metaTitle, metaDescription } = detail.seo;
+  const url = `/services/${detail.slug}`;
+
   return {
-    title: detail.seo.metaTitle,
-    description: detail.seo.metaDescription,
+    // absolute, because metaTitle already ends with "| 7xGrow"
+    title: { absolute: metaTitle },
+    description: metaDescription,
+    alternates: { canonical: url },
+    openGraph: {
+      type: "website",
+      url,
+      title: metaTitle,
+      description: metaDescription,
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: metaTitle,
+      description: metaDescription,
+    },
   };
 }
-
-// Small helper: the heading used on top of every section
-type SectionHeadProps = {
-  eyebrow: string;
-  title: string;
-  description?: string;
-};
-
-function SectionHead({ eyebrow, title, description }: SectionHeadProps) {
-  return (
-    <div className="mb-8 max-w-2xl md:mb-12">
-      <span className="text-xs font-medium uppercase tracking-widest text-brand-pink">
-        {eyebrow}
-      </span>
-      <h2 className="mt-2 text-2xl font-semibold leading-tight sm:text-4xl">
-        {title}
-      </h2>
-      {description && (
-        <p className="mt-3 text-sm leading-relaxed opacity-60 sm:text-base">
-          {description}
-        </p>
-      )}
-    </div>
-  );
-}
-
-const sectionClass =
-  "section-style horizontal-padding-style vertical-margin-style";
 
 export default async function ServicePage({ params }: Props) {
   const { slug } = await params;
@@ -67,11 +59,6 @@ export default async function ServicePage({ params }: Props) {
 
   const { hero, why, subServices, caseStudies, tools, process, faqs } = detail;
 
-  // Show 3 other services at the bottom of the page
-  const related = servicesItems
-    .filter((item) => item.slug !== slug)
-    .slice(0, 3);
-
   // Add an id to each FAQ, because the FAQ component needs it
   const faqItems: FaqItem[] = faqs.map((item) => ({
     ...item,
@@ -79,7 +66,12 @@ export default async function ServicePage({ params }: Props) {
 
   return (
     <>
-      <ServiceSlugHero />
+      <ServiceSlugHero hero={hero} />
+      <ServiceSlugWhy why={why} />
+      <ServiceSlugSubServices items={subServices} />
+      <ServiceSlugCases items={caseStudies} />
+      <ServiceSlugTools tools={tools} />
+      <ServiceSlugProcess items={process} />
       <FAQ items={faqItems} />
       <CTA />
     </>

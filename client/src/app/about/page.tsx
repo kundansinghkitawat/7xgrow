@@ -5,7 +5,16 @@ import { CTA } from "@/components/CTA";
 import Journey from "@/components/Journey";
 import { Mission } from "@/components/Mission";
 import { aboutBannerItems } from "@/lib/bannerItems";
+import { Metadata } from "next";
 import Image from "next/image";
+
+export const metadata: Metadata = {
+  title: "About 7xGrow",
+  description:
+    "Meet the team behind 7xGrow. We combine creativity, technical SEO and performance data to help businesses lead their industries.",
+  alternates: { canonical: "/about" },
+  openGraph: { url: "/about" },
+};
 
 export default function About() {
   return (

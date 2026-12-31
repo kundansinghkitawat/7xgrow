@@ -95,7 +95,7 @@ export default function HeroDashboard() {
             aria-label={`Bar chart of growth by year. ${yearlyGrowth
               .map((d) => `${d.year}: ${d.value}%`)
               .join(", ")}. Industry average is ${industryAverage}%.`}
-            className="grid min-h-0 flex-1 grid-cols-[2rem_1fr] grid-rows-[1fr_auto] gap-y-2 pt-2 sm:grid-cols-[2.5rem_1fr]"
+            className="grid min-h-0 flex-1 grid-cols-[2rem_minmax(0,1fr)] grid-rows-[1fr_auto] gap-y-2 pt-2 sm:grid-cols-[2.5rem_minmax(0,1fr)]"
           >
             <div className="relative">
               {yAxisTicks.map((t) => (
@@ -126,7 +126,7 @@ export default function HeroDashboard() {
                     <div
                       key={d.year}
                       tabIndex={0}
-                      className="group relative flex h-full flex-1 items-end outline-none"
+                      className="group relative flex h-full min-w-0 flex-1 items-end outline-none"
                     >
                       <div
                         className={`relative w-full rounded-2xl transition-colors duration-150 ${
@@ -147,7 +147,7 @@ export default function HeroDashboard() {
                         )}
 
                         <span
-                          className={`absolute left-1/2 top-2 -translate-x-1/2 rounded-full bg-white px-1 py-0.5 md:px-1.5 md:py-1 text-[10px] md:text-xs font-medium leading-none tracking-tighter flex items-center justify-center text-center text-black tabular-nums transition-opacity duration-150 ${
+                          className={`absolute left-1/2 top-2 -translate-x-1/2 whitespace-nowrap rounded-full bg-white px-1 py-0.5 md:px-1.5 md:py-1 text-[10px] md:text-xs font-medium leading-none tracking-tighter flex items-center justify-center text-center text-black tabular-nums transition-opacity duration-150 ${
                             isPeak
                               ? "opacity-100"
                               : "opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100"
@@ -177,7 +177,7 @@ export default function HeroDashboard() {
               {yearlyGrowth.map((d) => (
                 <span
                   key={d.year}
-                  className={`flex-1 text-center text-xs font-semibold leading-none tracking-tighter tabular-nums ${
+                  className={`min-w-0 flex-1 text-center text-[10px] font-semibold leading-none tracking-tighter tabular-nums sm:text-xs ${
                     d.year === peak.year ? "text-white" : "text-white/25"
                   }`}
                 >

@@ -19,7 +19,7 @@ export default function Journey() {
             style={{ top: `${TOP_OFFSET + index * HEADER_H}rem` }}
           >
             <div className="relative overflow-y-clip">
-              <div className="absolute inset-0 origin-bottom-left -skew-x-6 border-b-[0.15rem] border-l-[0.15rem] border-solid bg-black [border-image:linear-gradient(to_bottom_right,#3a3a3a,transparent)_1]" />
+              <div className="absolute inset-0 origin-bottom-left -skew-x-3 md:-skew-x-6 border-b-[0.15rem] border-l-[0.15rem] border-solid bg-black [border-image:linear-gradient(to_bottom_right,#3a3a3a,transparent)_1]" />
 
               <span className="absolute right-0 bottom-0 text-6xl tracking-tight leading-none font-thin text-right font-number italic-skew text-[#3a3a3a]/60">
                 {index + 1}

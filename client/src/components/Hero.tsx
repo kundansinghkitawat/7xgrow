@@ -15,7 +15,7 @@ export function Hero() {
           Built for Sustainable Growth
         </span>
 
-        <div className="relative z-0 text-7xl lg:text-8xl leading-none md:leading-[1.15] tracking-tight font-semibold text-center">
+        <div className="relative z-0 text-6xl sm:text-7xl lg:text-8xl leading-none md:leading-[1.15] tracking-tight font-semibold text-center">
           <span className="inline-block text-transparent brand-gradient bg-clip-text mr-[1vw] pb-[0.15em] -mb-[0.15em] md:pb-0 md:mb-0">
             Digital{" "}
           </span>

@@ -3,7 +3,7 @@ import Button from "./ui/Button";
 
 export function HeroButton() {
   return (
-    <div className="flex justify-center items-center gap-2.5 mt-12.5 md:mt-15">
+    <div className="flex justify-center items-center gap-2.5 mt-10">
       <Button>
         <Link href="/contact">Book demo</Link>
       </Button>

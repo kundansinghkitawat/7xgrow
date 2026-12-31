@@ -73,7 +73,7 @@ export function Bush() {
         </filter>
       </svg>
 
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full sm:w-[90%] h-auto xl:h-[65%] xl:w-auto">
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full sm:w-[90%] h-auto md:h-[65%] md:w-auto">
         {show && (
           <picture>
             <source media="(min-width: 1280px)" srcSet={BUSH_LG} />
