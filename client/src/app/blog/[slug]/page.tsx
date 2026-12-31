@@ -63,15 +63,29 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     return { title: "Post not found" };
   }
 
+  const url = `/blog/${post.slug}`;
+
   return {
     title: detail.seo.metaTitle,
     description: detail.seo.metaDescription,
+    keywords: post.tags,
+    authors: [{ name: post.author }],
+    alternates: { canonical: url },
     openGraph: {
       title: detail.seo.metaTitle,
       description: detail.seo.metaDescription,
       type: "article",
+      url,
       publishedTime: post.publishedAt,
       authors: [post.author],
+      section: post.category,
+      tags: post.tags,
+      images: [{ url: post.coverImage, alt: post.title }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: detail.seo.metaTitle,
+      description: detail.seo.metaDescription,
       images: [post.coverImage],
     },
   };
@@ -148,7 +162,7 @@ function BlockView({ block }: BlockProps) {
             &quot;
           </span>
           <p className="relative text-xl font-medium leading-snug tracking-tight text-white/30 md:text-3xl">
-            &quot;{" "}{block.text}
+            &quot; {block.text}
           </p>
         </blockquote>
       );

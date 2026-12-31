@@ -2,6 +2,15 @@ import { ChevronIcon, BoxPointIcon } from "@/components/Icons";
 import { serviceHref, servicesItems } from "@/lib/servicesItems";
 import { CTA } from "@/components/CTA";
 import Link from "next/link";
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Digital Marketing Services",
+  description:
+    "SEO, Google Ads, social media marketing, website design, content marketing, branding and email marketing, all under one roof.",
+  alternates: { canonical: "/services" },
+  openGraph: { url: "/services" },
+};
 
 function Chevron({ className }: { className?: string }) {
   return (
