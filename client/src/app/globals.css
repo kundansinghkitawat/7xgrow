@@ -21,7 +21,7 @@
   }
 
   .cta-vertical-padding-style {
-    @apply py-30;
+    @apply py-20;
   }
 
   .vertical-padding-style {
@@ -88,6 +88,17 @@
       transform: translateY(-50%);
     }
   }
+
+  --animate-marquee-x: marquee 40s linear infinite;
+
+  @keyframes marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
 }
 
 body {
@@ -97,8 +108,8 @@ body {
 }
 
 ::-webkit-scrollbar {
-  width: 0.4rem;
-  height: 0.4rem;
+  width: 0.25rem;
+  height: 0.25rem;
 }
 
 ::-webkit-scrollbar-track {
@@ -108,8 +119,6 @@ body {
 ::-webkit-scrollbar-thumb {
   background-color: #ffffff;
   border-radius: 9999px;
-  border: 0.12rem solid transparent;
-  background-clip: content-box;
 }
 
 ::-webkit-scrollbar-thumb:hover {
@@ -120,9 +129,11 @@ body {
   display: none;
 }
 
-* {
-  scrollbar-width: thin;
-  scrollbar-color: #ffffff #000000;
+@supports not selector(::-webkit-scrollbar) {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #ffffff #000000;
+  }
 }
 
 @keyframes card-shimmer {

@@ -40,7 +40,7 @@ export function FAQ({ items }: Props) {
                 type="button"
                 onClick={() => handleToggle(item.id)}
                 aria-expanded={isOpen}
-                className="relative flex w-full items-center justify-center px-10 py-4 font-medium"
+                className="relative flex w-full items-center justify-center px-10 py-4 font-medium cursor-pointer"
               >
                 <span
                   className={`${isOpen ? "text-white" : "text-white/30"} transition-colors duration-500 ease-out font-medium tracking-tight leading-snug`}

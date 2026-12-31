@@ -10,9 +10,9 @@ type Props = {
 } & ButtonHTMLAttributes<HTMLButtonElement>;
 
 const variantStyles: Record<Variant, string> = {
-  primary: "bg-brand-pink text-black font-medium border-2 border-black",
+  primary: "bg-brand-pink text-black font-medium border-2 border-black text-nowrap",
   secondary:
-    "bg-transparent text-white/40 border-2 border-white/15 hover:text-white/70 hover:border-white/30",
+    "bg-transparent text-white/40 border-2 border-white/15 hover:text-white/70 hover:border-white/30 text-nowrap",
 };
 
 const sizeStyles: Record<Size, string> = {
