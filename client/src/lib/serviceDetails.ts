@@ -60,8 +60,8 @@ export const serviceDetails: ServiceDetail[] = [
       title: "Data-Driven SEO for Predictable Growth",
       description:
         "Stop guessing. We use advanced search engineering and the CLARITY framework to drive high-intent revenue.",
-      primaryCta: "Claim Your Free Audit",
-      secondaryCta: "View Case Studies",
+      primaryCta: "Claim Free Audit",
+      secondaryCta: "Case Studies",
     },
     why: {
       title: "Your Strategic Partner for SEO Dominance",
@@ -212,8 +212,8 @@ export const serviceDetails: ServiceDetail[] = [
       title: "Social Media That Builds Brands, Not Just Followers",
       description:
         "We turn scrolling audiences into loyal communities with content, creators and community management that actually convert.",
-      primaryCta: "Get a Free Social Audit",
-      secondaryCta: "See Our Work",
+      primaryCta: "Claim Free Audit",
+      secondaryCta: "Case Studies",
     },
     why: {
       title: "Your Partner for Authentic Brand Presence",
@@ -357,8 +357,8 @@ export const serviceDetails: ServiceDetail[] = [
       title: "Google Ads That Capture Intent and Maximize ROI",
       description:
         "We reach buyers at the exact moment they search, and optimize every rupee for lead quality and return.",
-      primaryCta: "Get a Free Ads Audit",
-      secondaryCta: "View Results",
+      primaryCta: "Claim Free Audit",
+      secondaryCta: "Case Studies",
     },
     why: {
       title: "Your Partner for Profitable Paid Search",
@@ -509,8 +509,8 @@ export const serviceDetails: ServiceDetail[] = [
       title: "Fast, Beautiful Websites Built to Convert",
       description:
         "Performance-first design and development that mixes a premium look with solid technical foundations.",
-      primaryCta: "Plan My Website",
-      secondaryCta: "View Projects",
+      primaryCta: "Claim Free Audit",
+      secondaryCta: "Case Studies",
     },
     why: {
       title: "Your Partner for High-Performance Web Experiences",
@@ -654,8 +654,8 @@ export const serviceDetails: ServiceDetail[] = [
       title: "Content That Educates, Inspires and Converts",
       description:
         "We create high-quality content that earns trust, ranks on search and turns readers into customers.",
-      primaryCta: "Get a Content Plan",
-      secondaryCta: "Read Our Work",
+      primaryCta: "Claim Free Audit",
+      secondaryCta: "Case Studies",
     },
     why: {
       title: "Your Partner for Content With a Purpose",
@@ -799,8 +799,8 @@ export const serviceDetails: ServiceDetail[] = [
       title: "Brand Identities People Remember",
       description:
         "We craft strategy, visuals and messaging that make your brand stand out in a crowded market.",
-      primaryCta: "Start My Brand Project",
-      secondaryCta: "View Brand Work",
+      primaryCta: "Claim Free Audit",
+      secondaryCta: "Case Studies",
     },
     why: {
       title: "Your Partner for Distinctive, Consistent Branding",
@@ -944,8 +944,8 @@ export const serviceDetails: ServiceDetail[] = [
       title: "Email Marketing That Grows Customer Lifetime Value",
       description:
         "Automated sequences and personal campaigns that keep your brand top of mind and bring buyers back.",
-      primaryCta: "Get an Email Audit",
-      secondaryCta: "See Examples",
+      primaryCta: "Claim Free Audit",
+      secondaryCta: "Case Studies",
     },
     why: {
       title: "Your Partner for Revenue-Driving Email",
